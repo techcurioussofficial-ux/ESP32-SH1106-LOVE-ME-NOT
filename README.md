@@ -39,6 +39,17 @@ The project uses an SH1106 SPI OLED display with an ESP32.
 
 **Important:** Follow the exact GPIO pin connections defined in the Arduino code. SPI OLED modules may have different pin arrangements depending on the wiring and configuration.
 
+
+### ESP8266 NodeMCU Connections
+
+| OLED Pin | ESP8266 NodeMCU |
+|---|---|
+| VCC | 3V3 |
+| GND | GND |
+| SDA | D2 (GPIO 4) |
+| SCL | D1 (GPIO 5) |
+
+**Note:** Use the same connections for compatible 0.96-inch and 1.3-inch I2C OLED displays.
 ## Installation & Setup
 
 1. Download or clone this repository.
@@ -63,6 +74,18 @@ The different animation backgrounds create visual effects while the lyrics are d
 - ESP32 Display Experiments
 - Embedded Graphics Projects
 - Electronics Learning Projects
+
+
+## Project Images
+
+### OLED Setup
+![OLED Setup](Images/OLED-Setup.png)
+
+### OLED Animation
+![OLED Animation](Images/OLED-Animation.png)
+
+### Wiring Diagram
+![Wiring Diagram](Images/Wiring-Diagram.png)
 
 ## Author
 
